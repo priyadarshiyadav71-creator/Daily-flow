@@ -1,5 +1,11 @@
-import { Main } from "./components/main";
+import { Main } from "/components/Main";
+import { Header } from "./components/Header";
 
 export const App = () => {
-  return <Main />;
+  return (
+    <>
+      <Header />
+      <Main />
+    </>
+  );
 };
