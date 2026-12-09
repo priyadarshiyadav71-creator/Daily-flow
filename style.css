@@ -1,2 +1,86 @@
 @import 'tailwindcss';
 
+:root {
+  font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont,
+    "Segoe UI", sans-serif;
+  color: #172033;
+  background: #f7f8fc;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+}
+
+body {
+  min-width: 320px;
+  margin: 0;
+}
+
+.app-header {
+  background: #fff;
+  border-bottom: 1px solid #e8ebf2;
+}
+
+.app-header__content {
+  box-sizing: border-box;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  max-width: 1120px;
+  min-height: 88px;
+  margin: 0 auto;
+  padding: 16px 28px;
+}
+
+.app-header__brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 11px;
+  color: inherit;
+  text-decoration: none;
+}
+
+.app-header__mark {
+  display: grid;
+  width: 40px;
+  height: 40px;
+  place-items: center;
+  border-radius: 13px;
+  background: #6254e8;
+  color: #fff;
+  box-shadow: 0 5px 12px rgb(98 84 232 / 22%);
+}
+
+.app-header__mark svg {
+  width: 23px;
+  height: 23px;
+}
+
+.app-header__name {
+  font-size: 20px;
+  font-weight: 750;
+  letter-spacing: -0.7px;
+}
+
+.app-header__tagline {
+  margin: 0;
+  color: #7b8498;
+  font-size: 14px;
+}
+
+
+@media (max-width: 600px) {
+  .app-header__content {
+    min-height: 76px;
+    gap: 8px 12px;
+    flex-wrap: wrap;
+    padding: 14px 18px;
+  }
+
+  .app-header__tagline {
+    width: 100%;
+    padding-left: 52px;
+    margin-top: -10px;
+    font-size: 12px;
+  }
+
+}
+

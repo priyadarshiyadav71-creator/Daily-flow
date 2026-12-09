@@ -1,3 +1,3 @@
 export const Main = () => {
-  return <h3>Hello form main</h3>;
+  return <h3></h3>;
 };
